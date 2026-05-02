@@ -1,0 +1,6 @@
+@SoftOne_BE_HostAddress = http://localhost:5029
+
+GET {{SoftOne_BE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

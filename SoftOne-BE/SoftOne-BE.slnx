@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Application/Application.csproj" Id="8dc95449-8fe5-438c-84fa-62de1ea7d7e9" />
+  <Project Path="../Domain/Domain.csproj" Id="b5409241-559b-41c0-ba7d-c88a8bda0544" />
+  <Project Path="../Infrastructure/Infrastructure.csproj" Id="a39fbf95-cdd9-4c70-bf9c-1ea3bc715bee" />
+  <Project Path="SoftOne-BE.csproj" />
+</Solution>
